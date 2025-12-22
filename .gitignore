@@ -12,3 +12,5 @@ env/
 
 # Archivos de Jupyter checkpoints
 .ipynb_checkpoints
+
+mlruns/
