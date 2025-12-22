@@ -1,0 +1,14 @@
+# Archivos de python compilados
+__pycache__/
+*.py[cod]
+
+# Entorno virtual
+venv/
+env/
+.env
+
+# Archivos de sistema
+.DS_Store
+
+# Archivos de Jupyter checkpoints
+.ipynb_checkpoints
